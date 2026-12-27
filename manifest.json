@@ -1,7 +1,7 @@
 {
   "name": "Ben Ryan Real Estate Services",
   "short_name": "Ben Ryan RE",
-  "description": "California Licensed Broker · BPO Specialist · Santa Barbara REO & Real Estate Services",
+  "description": "California Licensed Broker · Santa Barbara Real Estate Services",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0d1b2a",
@@ -23,10 +23,10 @@
   ],
   "shortcuts": [
     {
-      "name": "Order BPO",
-      "short_name": "Order BPO",
-      "description": "Submit a Broker Price Opinion request",
-      "url": "/bpo-order.html",
+      "name": "Planning a Sale",
+      "short_name": "Selling?",
+      "description": "Help for trust, estate, and long-time owners",
+      "url": "/sellers.html",
       "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }]
     }
   ]
